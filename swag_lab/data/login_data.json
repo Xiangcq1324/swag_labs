@@ -1,0 +1,27 @@
+{
+  "login_001": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "success": "True"
+  },
+  "login_002": {
+    "username": "standard",
+    "password": "secret_sauce",
+    "success": "False"
+  },
+  "login_003": {
+    "username": "standard_user",
+    "password": "secret",
+    "success": "False"
+  },
+  "login_004": {
+    "username": "standard_user",
+    "password": "",
+    "success": "False"
+  },
+  "login_005": {
+    "username": "",
+    "password": "secret_sauce",
+    "success": "False"
+  }
+}
